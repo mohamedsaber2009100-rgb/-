@@ -1,0 +1,6 @@
+{
+  "name": "نور",
+  "description": "تطبيق نور الديني الإسلامي المتكامل: القرآن الكريم، الأذكار، الأحاديث النبوية، مواقيت الصلاة، القبلة، السبحة الإلكترونية، والتقويم الهجري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">نور</string>
+    <string name="sign_in_with_google">تسجيل الدخول بحساب Google</string>
+    <string name="continue_as_guest">المتابعة كزائر</string>
+    <string name="sign_out">تسجيل الخروج</string>
+    <string name="about_app_title">عن التطبيق</string>
+    <string name="creator_label">صاحب فكرة التطبيق</string>
+    <string name="creator_name">محمد صابر محمد</string>
+</resources>
